@@ -1,0 +1,198 @@
+{
+    "grupos": {
+        "A": [
+            "Catar",
+            "Equador",
+            "Senegal",
+            "Holanda"
+        ],
+        "B": [
+            "Inglaterra",
+            "Ira",
+            "EUA",
+            "Pais de Gales"
+        ]
+    },
+    "selecoes": {
+        "Catar": {
+            "grupo": "A",
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "derrotas": 2,
+            "gols_marcados": 0,
+            "gols_sofridos": 4,
+            "saldo_gols": -4,
+            "jogos_jogados": 2
+        },
+        "Equador": {
+            "grupo": "A",
+            "pontos": 3,
+            "vitorias": 1,
+            "empates": 0,
+            "derrotas": 0,
+            "gols_marcados": 2,
+            "gols_sofridos": 0,
+            "saldo_gols": 2,
+            "jogos_jogados": 1
+        },
+        "Senegal": {
+            "grupo": "A",
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "derrotas": 1,
+            "gols_marcados": 0,
+            "gols_sofridos": 2,
+            "saldo_gols": -2,
+            "jogos_jogados": 1
+        },
+        "Holanda": {
+            "grupo": "A",
+            "pontos": 6,
+            "vitorias": 2,
+            "empates": 0,
+            "derrotas": 0,
+            "gols_marcados": 6,
+            "gols_sofridos": 1,
+            "saldo_gols": 5,
+            "jogos_jogados": 2
+        },
+        "Inglaterra": {
+            "grupo": "B",
+            "pontos": 6,
+            "vitorias": 2,
+            "empates": 0,
+            "derrotas": 0,
+            "gols_marcados": 8,
+            "gols_sofridos": 2,
+            "saldo_gols": 6,
+            "jogos_jogados": 2
+        },
+        "Ira": {
+            "grupo": "B",
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "derrotas": 1,
+            "gols_marcados": 2,
+            "gols_sofridos": 6,
+            "saldo_gols": -4,
+            "jogos_jogados": 1
+        },
+        "EUA": {
+            "grupo": "B",
+            "pontos": 1,
+            "vitorias": 0,
+            "empates": 1,
+            "derrotas": 1,
+            "gols_marcados": 2,
+            "gols_sofridos": 5,
+            "saldo_gols": -3,
+            "jogos_jogados": 2
+        },
+        "Pais de Gales": {
+            "grupo": "B",
+            "pontos": 1,
+            "vitorias": 0,
+            "empates": 1,
+            "derrotas": 0,
+            "gols_marcados": 1,
+            "gols_sofridos": 1,
+            "saldo_gols": 0,
+            "jogos_jogados": 1
+        }
+    },
+    "jogadores": {
+        "Enner Valencia|Equador": {
+            "posicao": "Atacante",
+            "gols": 3
+        },
+        "Cody Gakpo|Holanda": {
+            "posicao": "Atacante",
+            "gols": 3
+        },
+        "Harry Kane|Inglaterra": {
+            "posicao": "Atacante",
+            "gols": 4
+        },
+        "Bukayo Saka|Inglaterra": {
+            "posicao": "Meio-campo",
+            "gols": 3
+        },
+        "Marcus Rashford|Inglaterra": {
+            "posicao": "Atacante",
+            "gols": 3
+        },
+        "Mehdi Taremi|Ira": {
+            "posicao": "Atacante",
+            "gols": 2
+        },
+        "Christian Pulisic|EUA": {
+            "posicao": "Meio-campo",
+            "gols": 1
+        },
+        "Timothy Weah|EUA": {
+            "posicao": "Atacante",
+            "gols": 1
+        },
+        "Gareth Bale|Pais de Gales": {
+            "posicao": "Atacante",
+            "gols": 1
+        },
+        "Boulaye Dia|Senegal": {
+            "posicao": "Atacante",
+            "gols": 1
+        },
+        "Famara Diedhiou|Senegal": {
+            "posicao": "Atacante",
+            "gols": 1
+        },
+        "Bamba Dieng|Senegal": {
+            "posicao": "Atacante",
+            "gols": 1
+        },
+        "Mohammed Muntari|Catar": {
+            "posicao": "Atacante",
+            "gols": 1
+        }
+    },
+    "partidas": {
+        "Equador|Catar": {
+            "gols_mandante": 2,
+            "gols_visitante": 0,
+            "status": "realizado",
+            "fase": "grupos"
+        },
+        "Inglaterra|Ira": {
+            "gols_mandante": 6,
+            "gols_visitante": 2,
+            "status": "realizado",
+            "fase": "grupos"
+        },
+        "EUA|Pais de Gales": {
+            "gols_mandante": 1,
+            "gols_visitante": 1,
+            "status": "realizado",
+            "fase": "grupos"
+        },
+        "Senegal|Holanda": {
+            "gols_mandante": 0,
+            "gols_visitante": 2,
+            "status": "realizado",
+            "fase": "grupos"
+        },
+        "Catar|Inglaterra": {
+            "gols_mandante": 0,
+            "gols_visitante": 2,
+            "status": "realizado",
+            "fase": "grupos"
+        },
+        "Holanda|EUA": {
+            "gols_mandante": 4,
+            "gols_visitante": 1,
+            "status": "realizado",
+            "fase": "grupos"
+        }
+    }
+}
